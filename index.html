@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Yusuf Ramadani - Portfolio</title>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="./assets/LogoMe.png" type="image/png">
+</head>
+<body>
+    
+    <canvas id="particles-canvas"></canvas>
+    
+    <nav class="navbar">
+        <div class="container nav-container">
+            <div class="nav-brand">YR.</div>
+            <div class="nav-right">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#projects" class="nav-link">Projects</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+                <div class="theme-toggle" id="themeToggleDesktop">
+                    <i class="fas fa-moon"></i>
+                </div>
+            </div>
+        </div>
+    </nav>
+    
+    <div class="theme-toggle mobile-theme-toggle" id="themeToggleMobile">
+        <i class="fas fa-moon"></i>
+    </div>
+    
+    <div class="mobile-nav-container">
+        <nav class="mobile-nav">
+            <a href="#about"><i class="fas fa-user"></i></a>
+            <a href="#skills-section"><i class="fas fa-code"></i></a>
+            <a href="#home" class="home-btn"><i class="fas fa-home"></i></a>
+            <a href="#projects"><i class="fas fa-briefcase"></i></a>
+            <a href="#contact"><i class="fas fa-envelope"></i></a>
+        </nav>
+    </div>
+    
+    <section id="home" class="hero reveal-on-scroll">
+        <div class="container">
+            <div class="hero-text">
+                <h1>Hi, I'm <br><span class="highlight-text">Yusuf Ramadani</span></h1>
+                <h2>Web Developer & Frontend Developer</h2>
+                <div class="btn-group">
+                    <a href="#projects" class="btn btn-primary">My Work</a>
+                    <a href="#contact" class="btn btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="img-wrapper" id="heroWrapper">
+                    
+                    <div class="tilt-box">
+                        <img src="./assets/PIXECT-20240729110540.jpg" alt="Yusuf Ramadani">
+                        <div class="spin-border"></div>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="about" style="padding: 100px 0 50px;">
+        <div class="container">
+            
+            <h2 class="section-title title-floating reveal-on-scroll">About Me</h2>
+            <p class="section-subtitle title-floating reveal-on-scroll">Get to know me better</p>
+            
+            <div class="profile-container-floating">
+                <div class="floating-icon icon-react"><i class="fab fa-react"></i></div>
+                <div class="floating-icon icon-js"><i class="fab fa-js-square"></i></div>
+                <div class="floating-icon icon-html"><i class="fab fa-html5"></i></div>
+                <div class="floating-icon icon-css"><i class="fab fa-css3-alt"></i></div>
+                <div class="floating-icon icon-code"><i class="fas fa-code"></i></div>
+                
+                <div class="profile-glass-card mouse-glow-target">
+                    <div class="profile-layout-grid">
+                        <div class="profile-content-left">
+                            <div class="profile-header">
+                                <h3 class="hacker-text" data-value="Hello, I'm Yusuf">Hello, I'm Yusuf</h3>
+                                <span class="profile-role">Frontend Developer & UI/UX Enthusiast</span>
+                            </div>
+                            <div class="profile-body">
+                                <p>
+                                    Saya adalah pengembang web yang berdedikasi untuk menciptakan pengalaman digital yang estetis, responsif, dan intuitif. 
+                                    <br><br>
+                                    Spesialisasi di ekosistem modern seperti <strong>React JS</strong> dan <strong>Tailwind CSS</strong>.
+                                </p>
+                            </div>
+                            <div class="profile-footer">
+                                <div class="summary-socials">
+                                    <a href="#" target="_blank"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#" target="_blank"><i class="fab fa-github"></i></a>
+                                    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                                </div>
+                                <div class="summary-buttons">
+                                    <a href="#contact" class="btn btn-primary btn-sm magnetic-btn">Let's Talk</a>
+                                    <a href="#" class="btn btn-secondary btn-sm magnetic-btn">Download CV <i class="fas fa-download"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="profile-visual-right">
+                            <div class="orbit-system">
+                                <div class="orbit-center"><i class="fab fa-react"></i></div>
+                                <div class="orbit-ring ring-1"><div class="orbit-icon item-js"><i class="fab fa-js"></i></div></div>
+                                <div class="orbit-ring ring-2">
+                                    <div class="orbit-icon item-html"><i class="fab fa-html5"></i></div>
+                                    <div class="orbit-icon item-css"><i class="fab fa-css3-alt"></i></div>
+                                </div>
+                                <div class="orbit-ring ring-3"><div class="orbit-icon item-code"><i class="fas fa-code"></i></div></div>
+                            </div>
+                        </div>
+                    </div>
+                </div> 
+            </div>
+        </div>
+    </section>
+    
+    <section id="experience" class="about-section-full reveal-on-scroll">
+        <div class="container">
+            
+            <h2 class="section-title">Experience</h2>
+            <p class="section-subtitle">My Technical Journey</p>
+            
+            <div id="skills-section">
+                <h3 style="text-align: center; margin: 0 0 30px; color: var(--dark);">Technical Skills</h3>
+                <div class="skills-wrapper">
+                    <div class="skill-circle">
+                        <div class="svg-container">
+                            <svg class="progress-ring">
+                                <circle class="progress-ring__circle-bg" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring__circle" r="52" cx="60" cy="60" data-percent="95"/>
+                            </svg>
+                            <div class="skill-percent">0%</div>
+                        </div>
+                        <div class="skill-name">HTML & CSS</div>
+                    </div>
+                    <div class="skill-circle">
+                        <div class="svg-container">
+                            <svg class="progress-ring">
+                                <circle class="progress-ring__circle-bg" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring__circle" r="52" cx="60" cy="60" data-percent="85"/>
+                            </svg>
+                            <div class="skill-percent">0%</div>
+                        </div>
+                        <div class="skill-name">JavaScript</div>
+                    </div>
+                    <div class="skill-circle">
+                        <div class="svg-container">
+                            <svg class="progress-ring">
+                                <circle class="progress-ring__circle-bg" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring__circle" r="52" cx="60" cy="60" data-percent="80"/>
+                            </svg>
+                            <div class="skill-percent">0%</div>
+                        </div>
+                        <div class="skill-name">React JS</div>
+                    </div>
+                    <div class="skill-circle">
+                        <div class="svg-container">
+                            <svg class="progress-ring">
+                                <circle class="progress-ring__circle-bg" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring__circle" r="52" cx="60" cy="60" data-percent="75"/>
+                            </svg>
+                            <div class="skill-percent">0%</div>
+                        </div>
+                        <div class="skill-name">Tailwind</div>
+                    </div>
+                </div>
+            </div>
+            
+            <div style="margin-top: 80px;"></div>
+            
+            <div class="education-wrapper">
+                <h3 style="text-align: center; margin: 0 0 40px; color: var(--dark);">Education History</h3>
+                <div class="timeline">
+                    <div class="timeline-item reveal-on-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card edu-card">
+                            <div class="edu-img">
+                                <img src="https://via.placeholder.com/100?text=Univ" alt="Kampus">
+                            </div>
+                            <div class="edu-info">
+                                <span class="timeline-date">2018 - 2022</span>
+                                <h4>Universitas Teknologi Digital</h4>
+                                <p class="edu-role">Sarjana Komputer (S.Kom)</p>
+                                <p class="edu-desc">Jurusan Teknik Informatika. Lulus dengan predikat Cum Laude.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="timeline-item reveal-on-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="glass-card edu-card">
+                            <div class="edu-img">
+                                <img src="https://via.placeholder.com/100?text=SMK" alt="SMK">
+                            </div>
+                            <div class="edu-info">
+                                <span class="timeline-date">2023 - 2026</span>
+                                <h4>SMK Negeri 1 Banyuwangi</h4>
+                                <p class="edu-role">Rekayasa Perangkat Lunak</p>
+                                <p class="edu-desc">Mempelajari dasar-dasar pemrograman dan pengembangan web.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    
+    <section id="projects" style="padding: 50px 0;">
+        <div class="container">
+            <h2 class="section-title reveal-on-scroll">Selected Works</h2>
+            <p class="section-subtitle reveal-on-scroll">Scroll down to see the magic</p>
+            
+            <div class="stack-area">
+                
+                <div class="card-stack" style="--index: 1;">
+                    <div class="card-content">
+                        <div class="card-left">
+                            <span class="card-num">01</span>
+                            <h3>E-Commerce Dashboard</h3>
+                            <p>Platform manajemen produk lengkap dengan analisis data real-time, mode gelap, dan manajemen stok inventaris yang kompleks.</p>
+                            <div class="tags">
+                                <span>React</span>
+                                <span>Redux</span>
+                                <span>Tailwind</span>
+                            </div>
+                            <a href="#" class="btn-link">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="card-right">
+                            <img src="https://cdn.dribbble.com/userupload/9000434/file/original-903fac30a0a944a36dcfaeb29e373619.png?format=webp&resize=400x300&vertical=center" alt="Project 1">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-stack" style="--index: 2;">
+                    <div class="card-content">
+                        <div class="card-left">
+                            <span class="card-num">02</span>
+                            <h3>Company Landing Page</h3>
+                            <p>Website profil perusahaan modern dengan animasi scroll yang halus (GSAP) dan optimasi SEO untuk meningkatkan visibilitas.</p>
+                            <div class="tags">
+                                <span>HTML5</span>
+                                <span>GSAP</span>
+                                <span>SASS</span>
+                            </div>
+                            <a href="#" class="btn-link">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="card-right">
+                            <img src="./assets/ExampleIMG.png" alt="Project 2">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-stack" style="--index: 3;">
+                    <div class="card-content">
+                        <div class="card-left">
+                            <span class="card-num">03</span>
+                            <h3>Finance Tracker App</h3>
+                            <p>Aplikasi pencatat keuangan pribadi dengan visualisasi grafik interaktif menggunakan Chart.js dan database Firebase.</p>
+                            <div class="tags">
+                                <span>VueJS</span>
+                                <span>Firebase</span>
+                                <span>ChartJS</span>
+                            </div>
+                            <a href="#" class="btn-link">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="card-right">
+                            <img src="https://via.placeholder.com/600x400" alt="Project 3">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="card-stack" style="--index: 4;">
+                    <div class="card-content">
+                        <div class="card-left">
+                            <span class="card-num">04</span>
+                            <h3>AI Chatbot Interface</h3>
+                            <p>Antarmuka chat berbasis AI dengan integrasi API OpenAI, mendukung voice recognition dan text-to-speech.</p>
+                            <div class="tags">
+                                <span>NextJS</span>
+                                <span>OpenAI API</span>
+                            </div>
+                            <a href="#" class="btn-link">View Project <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                        <div class="card-right">
+                            <img src="https://via.placeholder.com/600x400" alt="Project 4">
+                        </div>
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+    
+    <section id="contact" class="contact-section reveal-on-scroll">
+        <div class="container">
+            <h2 class="section-title">Let's Connect</h2>
+            <p class="section-subtitle">Interested in working together?</p>
+            <div class="social-icons">
+                <a href="https://github.com/YusufRamadani2025"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="mailto:email@example.com"><i class="fas fa-envelope"></i></a>
+            </div>
+            <p class="footer-text">© 2025 Yusuf Ramadani. All rights reserved.</p>
+        </div>
+    </section>
+    
+    <div class="cursor-inverted" id="cursorInverted"></div>
+    <script src="script.js"></script>
+</body>
+</html>
